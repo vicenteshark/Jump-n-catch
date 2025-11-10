@@ -1,0 +1,10 @@
+images {
+  image: "/main/assets/sprites/Sprites/Bloco.png"
+}
+images {
+  image: "/main/assets/sprites/Sprites/Inimigo.png"
+}
+images {
+  image: "/main/assets/sprites/Sprites/Player.png"
+}
+extrude_borders: 2

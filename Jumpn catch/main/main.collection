@@ -1,0 +1,255 @@
+name: "main"
+instances {
+  id: "chao"
+  prototype: "/main/chao.go"
+  position {
+    x: 16.116703
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao1"
+  prototype: "/main/chao.go"
+  position {
+    x: 48.116703
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao2"
+  prototype: "/main/chao.go"
+  position {
+    x: 80.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao3"
+  prototype: "/main/chao.go"
+  position {
+    x: 112.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao4"
+  prototype: "/main/chao.go"
+  position {
+    x: 144.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao5"
+  prototype: "/main/chao.go"
+  position {
+    x: 176.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao6"
+  prototype: "/main/chao.go"
+  position {
+    x: 48.116703
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao7"
+  prototype: "/main/chao.go"
+  position {
+    x: 112.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao8"
+  prototype: "/main/chao.go"
+  position {
+    x: 80.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao9"
+  prototype: "/main/chao.go"
+  position {
+    x: 144.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao10"
+  prototype: "/main/chao.go"
+  position {
+    x: 177.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao11"
+  prototype: "/main/chao.go"
+  position {
+    x: 208.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao12"
+  prototype: "/main/chao.go"
+  position {
+    x: 241.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao13"
+  prototype: "/main/chao.go"
+  position {
+    x: 273.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao14"
+  prototype: "/main/chao.go"
+  position {
+    x: 305.1167
+    y: 16.176311
+  }
+}
+instances {
+  id: "chao15"
+  prototype: "/main/chao.go"
+  position {
+    x: 209.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao16"
+  prototype: "/main/chao.go"
+  position {
+    x: 241.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao17"
+  prototype: "/main/chao.go"
+  position {
+    x: 273.1167
+    y: 48.17631
+  }
+}
+instances {
+  id: "chao18"
+  prototype: "/main/chao.go"
+  position {
+    x: 241.1167
+    y: 79.17631
+  }
+}
+instances {
+  id: "chao19"
+  prototype: "/main/chao.go"
+  position {
+    x: 209.1167
+    y: 79.17631
+  }
+}
+instances {
+  id: "chao20"
+  prototype: "/main/chao.go"
+  position {
+    x: 177.1167
+    y: 79.17631
+  }
+}
+instances {
+  id: "chao21"
+  prototype: "/main/chao.go"
+  position {
+    x: 145.1167
+    y: 79.17631
+  }
+}
+instances {
+  id: "chao22"
+  prototype: "/main/chao.go"
+  position {
+    x: 113.1167
+    y: 79.17631
+  }
+}
+instances {
+  id: "chao23"
+  prototype: "/main/chao.go"
+  position {
+    x: 80.1167
+    y: 79.17631
+  }
+}
+instances {
+  id: "chao24"
+  prototype: "/main/chao.go"
+  position {
+    x: 112.1167
+    y: 110.17631
+  }
+}
+instances {
+  id: "chao25"
+  prototype: "/main/chao.go"
+  position {
+    x: 146.1167
+    y: 110.17631
+  }
+}
+instances {
+  id: "chao26"
+  prototype: "/main/chao.go"
+  position {
+    x: 177.1167
+    y: 110.17631
+  }
+}
+instances {
+  id: "chao27"
+  prototype: "/main/chao.go"
+  position {
+    x: 209.1167
+    y: 110.17631
+  }
+}
+instances {
+  id: "chao28"
+  prototype: "/main/chao.go"
+  position {
+    x: 177.1167
+    y: 142.17632
+  }
+}
+instances {
+  id: "chao29"
+  prototype: "/main/chao.go"
+  position {
+    x: 145.1167
+    y: 142.17632
+  }
+}
+instances {
+  id: "inimigo"
+  prototype: "/main/inimigo.go"
+  position {
+    x: 150.0
+    y: 179.0
+  }
+  scale3 {
+    x: 2.008955
+    y: 2.124299
+    z: 1.186667
+  }
+}
+scale_along_z: 0
