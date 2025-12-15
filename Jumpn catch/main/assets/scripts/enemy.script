@@ -1,6 +1,6 @@
-go.property("speed", 200)
-go.property("left_limit", 550) -- pode mudar
-go.property("right_limit", 850) -- pode mudar
+go.property("speed", 100)
+go.property("left_limit", 140) -- pode mudar
+go.property("right_limit", 200) -- pode mudar
 
 function init(self)
 	self.dir = 1

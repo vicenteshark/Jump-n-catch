@@ -1,3 +1,7 @@
+components {
+  id: "player"
+  component: "/main/assets/scripts/player.script"
+}
 embedded_components {
   id: "collisionobject"
   type: "collisionobject"

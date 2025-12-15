@@ -1,3 +1,7 @@
+components {
+  id: "enemy"
+  component: "/main/assets/scripts/enemy.script"
+}
 embedded_components {
   id: "collisionobject"
   type: "collisionobject"
@@ -5,8 +9,8 @@ embedded_components {
   "mass: 0.0\n"
   "friction: 0.1\n"
   "restitution: 0.5\n"
-  "group: \"Enemy\"\n"
-  "mask: \"Player\"\n"
+  "group: \"enemy\"\n"
+  "mask: \"player\"\n"
   "mask: \"ground\"\n"
   "embedded_collision_shape {\n"
   "  shapes {\n"
